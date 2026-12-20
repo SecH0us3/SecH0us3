@@ -196,7 +196,7 @@ Selected books from my reading list:
 <tr>
 <td width="50%" valign="top">
 
-- 🏛️ **[Designing Data-Intensive Applications](https://yoursec.substack.com/p/must-read-books-for-developers)** - *Martin Kleppmann*  
+- 🏛️ **[Designing Data-Intensive Applications (2nd Edition)](https://learning.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/)** - *Martin Kleppmann*  
   *Data systems, distributed architectures, and scalability*
 - 🏢 **[Microsoft .NET - Architecting Applications for the Enterprise](https://yoursec.substack.com/p/must-read-books-for-developers)** - *Dino Esposito*  
   *Enterprise patterns, layered design, and maintainable .NET architecture*

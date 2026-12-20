@@ -171,10 +171,6 @@ veripii scan fs .
 - Delivered to chat, email, Slack, Teams, Telegram, files, or GitHub issues
 - 🌐 **Live Site:** [vuln-digest.secmy.app](https://vuln-digest.secmy.app/)
 
-```text
-Set up a vulnerability digest: https://vuln-digest.secmy.app/README.md
-```
-
 </td>
 </tr>
 </table>

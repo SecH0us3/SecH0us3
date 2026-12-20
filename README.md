@@ -72,7 +72,7 @@
  7. Network Defense & Traffic Analysis      [████████████████░░░░]  Packet Inspection, TLS, Reverse Proxies
  8. Secure CI/CD & AI Agent Guardrails      [████████████████░░░░]  Pipeline Security, Prompt Defenses
  9. Security Standards & Compliance         [███████████████░░░░░]  NIST, GDPR, HIPAA, Best Practices
-10. Software Development                    [███████████████░░░░░]  C#, F#, Go, Python, TypeScript
+10. Software Development                    [███████████████░░░░░]  Rust, C#, F#, Go, Python, TypeScript
 ```
 
 ---
@@ -81,7 +81,7 @@
 
 | Category / Vendor | Technologies & Ecosystem |
 | :--- | :--- |
-| **Languages & Runtimes** | <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" /> <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" /> <img src="https://img.shields.io/badge/F%23-378BBA?style=flat-square&logo=fsharp&logoColor=white" alt="F#" /> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> |
+| **Languages & Runtimes** | <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" /> <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" /> <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" /> <img src="https://img.shields.io/badge/F%23-378BBA?style=flat-square&logo=fsharp&logoColor=white" alt="F#" /> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> |
 | **Databases & Caching** | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" /> <img src="https://img.shields.io/badge/MSSQL-CC292B?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="MSSQL" /> <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle" /> |
 | **Messaging & Queues** | <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" /> <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ" /> |
 | **Cloudflare Ecosystem** | <img src="https://img.shields.io/badge/WAF-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="WAF" /> <img src="https://img.shields.io/badge/Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Workers" /> <img src="https://img.shields.io/badge/Workers_AI-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Workers AI" /> <img src="https://img.shields.io/badge/Queues-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Queues" /> <img src="https://img.shields.io/badge/D1_SQL-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="D1" /> <img src="https://img.shields.io/badge/R2_Storage-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="R2" /> <img src="https://img.shields.io/badge/KV-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="KV" /> |
@@ -145,6 +145,34 @@ npx @waf-checker/cli \
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔒 [veripii](https://github.com/SecH0us3/veripii)
+*Autonomous, 100% offline PII/PCI scanner for Git repositories, filesystems, and CI/CD pipelines, built in Rust*
+- Native checksum validation for **payment cards, IBANs, passports (MRZ), and national IDs** (US, EU, UK, RU/CIS, BR, APAC) + custom rules
+- Scans **Git history, archives, Office docs, PDFs (with offline OCR), SQLite, Parquet, and container images** in memory with Zero-Leak output
+- Includes **AI coding agent hooks** (Claude Code, Codex, Cursor), **MCP server**, **GitHub Action** (Cosign-verified), local **ONNX NER** verifier, and **Desktop app**
+- 🌐 **Live Site:** [veripii.secmy.app](https://veripii.secmy.app/)
+
+```bash
+brew install SecH0us3/veripii/veripii
+veripii scan fs .
+```
+
+</td>
+<td width="50%" valign="top">
+
+### 📡 [vuln-digest](https://github.com/SecH0us3/vuln-digest)
+*Scheduled vulnerability digests for any AI assistant: Claude, ChatGPT, Gemini, Codex, Cursor*
+- Give the assistant one file: it interviews you about your stack, writes a profile, and sets up a scheduled job
+- Each report covers what is new, whether it affects your stack, whether it is exploited, and what to do
+- Sources: **CISA KEV**, **OSV**, **GitHub Advisories**, **NVD**, **FIRST EPSS**, **CVE.org**, Cloudflare Radar, and vendor feeds
+- Delivered to chat, email, Slack, Teams, Telegram, files, or GitHub issues
+- 🌐 **Live Site:** [vuln-digest.secmy.app](https://vuln-digest.secmy.app/)
+
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -169,6 +197,8 @@ Selected books from my reading list:
 <td width="50%" valign="top">
 
 - 🏛️ **[Designing Data-Intensive Applications](https://yoursec.substack.com/p/must-read-books-for-developers)** - *Martin Kleppmann*  
+  *Data systems, distributed architectures, and scalability*
+- 🏛️ **[Designing Data-Intensive Applications (2nd Edition)](https://learning.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/)** - *Martin Kleppmann*  
   *Data systems, distributed architectures, and scalability*
 - 🏢 **[Microsoft .NET - Architecting Applications for the Enterprise](https://yoursec.substack.com/p/must-read-books-for-developers)** - *Dino Esposito*  
   *Enterprise patterns, layered design, and maintainable .NET architecture*
